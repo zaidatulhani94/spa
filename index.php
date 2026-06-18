@@ -42,8 +42,12 @@
 
             <div class="box">
                 <h2>Misi</h2>
-                <p>Menyediakan rawatan dan servis berkualiti dengan harga perpatutan. Menyediakan produk kecantikan yang terbukti berkesan dari sudut saintifik.
-        </div>
+                <p>1.Menggunakan mesin yang berteknologi tinggi, Menyelesaikan masalah kulit. <br>
+                    2.Menyediakan rawatan dan servis berkualiti dengan harga perpatutan. <br>
+                    3.Menyediakan produk kecantikan yang terbukti berkesan dari sudut saintifik.
+                    
+                </p>
+            </div>
         </div>
 
 

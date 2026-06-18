@@ -15,6 +15,8 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 50px;
+    border-bottom: 1px solid black;
+    background: #fff2cc;
 }
 
 .logo {
@@ -67,11 +69,11 @@ button {
 }
 
 .spa-btn {
-    background: #87cefa;
+    background: #e2ca5e;
 }
 
 .marketing-btn {
-    background: #87cefa;
+    background: hsl(56, 89%, 55%);
 }
 
 button:hover {
